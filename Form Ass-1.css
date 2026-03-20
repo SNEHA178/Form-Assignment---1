@@ -1,0 +1,170 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    background: linear-gradient(135deg, #181818, #3a1b1b, #d47013);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.container{
+    width: 100%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box{
+    width: 100%;
+    max-width: 420px;
+    background-color: white;
+    padding: 40px 30px;/*top-bottom 40px, left-right 30px*/
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.35);/* This box-shadow adds a soft shadow behind the login box, so it looks slightly lifted and more attractive*/
+}
+
+.login-box h1{
+    text-align: center;
+    margin-bottom: 30px;
+    color: #111111;
+    font-size: 38px;
+}
+
+form label{
+    display: block;
+    margin-bottom: 8px;
+    margin-top: 15px;
+    color: #222222;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.input-box{
+    display: flex;
+    align-items: center;
+    border: 2px solid #dddddd;
+    border-radius: 10px;
+    padding: 12px;
+    margin-bottom: 10px;
+    background-color: #f9f9f9;
+}
+
+.input-box i{
+    color: #ff7a00;
+    margin-right: 10px;
+    font-size: 16px;
+}
+
+.input-box input{
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 15px;
+    background: transparent;
+}
+
+.forgot-password{
+    text-align: right;
+    margin-top: 8px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #444444;
+    cursor: pointer;
+}
+
+button{
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(to right, #ff7a00, #111111);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    transform: scale(1.03);
+}
+
+.text{
+    text-align: center;
+    margin: 28px 0 18px;
+    color: #444444;
+    font-size: 15px;
+}
+
+.social-icons{
+     display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 60px;
+}
+
+.social-icons a{
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.facebook{
+    background-color: #1877f2;
+}
+
+.twitter{
+    background-color: #090a0a;
+}
+
+.google{
+    background-color: rgb(77, 222, 77);
+}
+
+.signup-link{
+    text-align: center;
+}
+
+.signup-link p{
+    color: #444444;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+.signup-link a{
+    text-decoration: none;
+    color:  #ff7a00;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.signup-link a:hover{
+    color: #0b0b0b;
+}
+
+@media(max-width: 500px){
+    .login-box{
+        padding: 30px 20px;
+    }
+
+    .login-box h1{
+        font-size: 30px;
+    }
+
+    .social-icons{
+        margin-bottom: 40px;
+    }
+}
